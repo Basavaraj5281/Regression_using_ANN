@@ -12,9 +12,7 @@ venv/
 .ipynb_checkpoints/
 
 # ===== ML / Models =====
-*.h5
-*.pkl
-*.joblib
+
 
 # ===== Logs =====
 *.log
@@ -28,4 +26,4 @@ Thumbs.db
 .idea/
 
 
-Churn_Modelling.csv
+Salary_Modelling.csv
